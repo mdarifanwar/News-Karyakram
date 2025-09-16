@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/News-Karyakram/static/css/main.e6c13ad2.css",
+    "main.js": "/News-Karyakram/static/js/main.fd80f329.js",
+    "static/js/453.ebed09d4.chunk.js": "/News-Karyakram/static/js/453.ebed09d4.chunk.js",
+    "static/media/loading.gif": "/News-Karyakram/static/media/loading.e9202c75d969bfbffe5a.gif",
+    "index.html": "/News-Karyakram/index.html",
+    "main.e6c13ad2.css.map": "/News-Karyakram/static/css/main.e6c13ad2.css.map",
+    "main.fd80f329.js.map": "/News-Karyakram/static/js/main.fd80f329.js.map",
+    "453.ebed09d4.chunk.js.map": "/News-Karyakram/static/js/453.ebed09d4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.fd80f329.js"
+  ]
+}
