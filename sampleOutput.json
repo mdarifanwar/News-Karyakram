@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "totalResults": 10,
+  "articles": [
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "No 10 files raise questions over whether Tory donations were legal",
+      "description": "A foreign billionaire who met then-PM Boris Johnson at Downing Street was described in an official log as a \"donor\".",
+      "url": "https://www.bbc.co.uk/news/articles/cp3qww29146o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/da49/live/a3f0c360-8e53-11f0-b199-41ee52afc86b.jpg",
+      "publishedAt": "2025-09-10T17:22:26.8263157Z",
+      "content": "Mr Said, rather than his wife Rosemary, was described as the \"donor\" in official Downing Street logs when the pair attended a nearly 90-minute meeting with Johnson, his chief of staff and his politic… [+1658 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Oracle's Larry Ellison surpasses Elon Musk as world's richest man",
+      "description": "The Oracle cofounder's wealth has overtaken Musk's fortune, propelled by an AI boom.",
+      "url": "https://www.bbc.co.uk/news/articles/cx2rp992y88o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/398b/live/d9604380-8e5e-11f0-96e7-475804d250b1.jpg",
+      "publishedAt": "2025-09-10T17:22:23.1865963Z",
+      "content": "When Trump returned to the White House in January, Ellison, 81, appeared alongside OpenAI's Sam Altman and SoftBank's Masayoshi Son to announce a project called Stargate, to build out AI infrastructu… [+588 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Harry enters Clarence House after reports he will meet King",
+      "description": "There has been no face to face meeting between father and son since February 2024.",
+      "url": "https://www.bbc.co.uk/news/articles/cly14jq42djo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c32/live/eec9db20-8e66-11f0-84c8-99de564f0440.jpg",
+      "publishedAt": "2025-09-10T17:07:23.0304069Z",
+      "content": "The last time that father and son met was soon after the King's cancer diagnosis last year, with Prince Harry flying to the UK for a brief meeting.\r\nThere have been visits to the UK by Prince Harry s… [+883 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Nasa rover finds rocks on Mars with potential signs of past life",
+      "description": "Unusual mudstones found on the Red Planet are potentially associated with ancient Martian microbes.",
+      "url": "https://www.bbc.co.uk/news/articles/cd725pj0g9ro",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76f6/live/29389990-8da9-11f0-a306-c7044329a9c6.jpg",
+      "publishedAt": "2025-09-10T16:22:17.7325639Z",
+      "content": "The rover used several instruments in its onboard lab to analyse the minerals in the rocks. This data was then beamed back to Earth for scientists to study.\r\n\"We think what we've found is evidence fo… [+990 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Southport inquiry: 'I hid in toilet with child as killer banged on door'",
+      "description": "Speaking publicly for the first time, dance teacher Heidi Liddle says she feels \"crushing guilt\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckg3xnv1lq2o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fdd8/live/9ac4abb0-8e55-11f0-ad69-c7a3b3c58a16.jpg",
+      "publishedAt": "2025-09-10T16:07:24.9837305Z",
+      "content": "Ms Lucas was also emotional as she gave her impact statement.\r\nShe said she called 999 amid the \"bedlam\" and \"chaos\" as she and Ms Liddle tried to push terrified children out of harm's way.\r\n\"Not kno… [+1128 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Trump is used to shaking off criticism. The Epstein saga is different",
+      "description": "While there is no suggestion of criminal wrongdoing by Trump, the political consequences of the Epstein saga on the US president are very real",
+      "url": "https://www.bbc.co.uk/news/articles/cp8j3e5g74no",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/01d7/live/cf4609d0-8e35-11f0-b391-6936825093bd.png",
+      "publishedAt": "2025-09-10T14:52:24.9361738Z",
+      "content": "One note, which appears to be from a Florida property investor, includes a photograph of Epstein holding a large novelty cheque seemingly from Trump. The accompanying text jokes that Epstein sold a \"… [+840 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Weleda launches inquiry into Nazi camp skin test claims",
+      "description": "A new study alleges the skincare brand's product was used for human experiments by a Nazi doctor.",
+      "url": "https://www.bbc.co.uk/news/articles/cy7pgd5nkr6o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3afe/live/2be11fb0-8e2a-11f0-8bfd-43c7ca883cc7.png",
+      "publishedAt": "2025-09-10T13:22:17.0932711Z",
+      "content": "The 104-year-old company, which is known for its Skin Food range of skincare products, said it was committed to \"transparently researching our history\".\r\nIt expects the results of its new investigati… [+726 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Banksy 'judge' mural scrubbed from Royal Courts of Justice wall",
+      "description": "The artwork of a judge hitting a protester with a gavel has been removed from the listed building.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2z30p033ro",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/789b/live/036b3b30-8e37-11f0-8bfd-43c7ca883cc7.jpg",
+      "publishedAt": "2025-09-10T12:37:23.420689Z",
+      "content": "Banksy's stencilled graffiti is often critical of government policy, war and capitalism.\r\nLast summer, the artist began an animal-themed campaign in the capital of nine works, which concluded with a … [+600 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Remains of missing Jordan Moray from Cwmbach found after six years",
+      "description": "Jordan Moray went missing from his flat six years ago with his mobile phone still charging.",
+      "url": "https://www.bbc.co.uk/news/articles/c5yevdrxjj5o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7209/live/c1bd4b90-8e33-11f0-b783-b73528cf380c.jpg",
+      "publishedAt": "2025-09-10T11:37:22.5606589Z",
+      "content": "The remains of a man who went missing six years ago have been found, police have said. \r\nJordan Moray, from Cwmbach, near Aberdare in Rhondda Cynon Taf, was reported missing from his flat with his ga… [+343 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Mandelson expresses 'tremendous' regret over Epstein friendship",
+      "description": "The ambassador to the US likens his past association with the convicted paedophile to \"an albatross around my neck\".",
+      "url": "https://www.bbc.co.uk/news/articles/c5yevwvvneyo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/827a/live/29ee0aa0-8e1c-11f0-9a81-1bda5b75aefe.jpg",
+      "publishedAt": "2025-09-10T08:52:23.3424918Z",
+      "content": "He said he believed more \"embarrassing\" material including letters and emails would be released.\r\nOn Tuesday, a Downing Street spokesperson has said that the prime minister still has confidence in Lo… [+666 chars]"
+    }
+  ]
+}
