@@ -9,9 +9,9 @@ const News = (props) => {
   const [page, setPage] = useState(1);
   const [totalResults, setTotalResults] = useState(0);
 
-  // Fixed function with null/undefined check
+  
   const capitalizeFirstLetter = (string) => {
-    if (!string) return ''; // Handle undefined or null values
+    if (!string) return '';
     return string.charAt(0).toUpperCase() + string.slice(1);
   };
 
